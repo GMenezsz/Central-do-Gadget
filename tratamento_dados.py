@@ -1,7 +1,12 @@
+from pathlib import Path
+
 import pandas as pd
 import numpy as np
 
-bruto = pd.read_csv("ex001/planilhas/desafio_lojas_vendas.csv", sep="\x00", header=None, encoding="utf-8")
+# Pasta "planilhas" ao lado deste arquivo (funciona de qualquer pasta onde o terminal esteja)
+PASTA_PLANILHAS = Path(__file__).parent / "planilhas"
+
+bruto = pd.read_csv(PASTA_PLANILHAS / "desafio_lojas_vendas.csv", sep="\x00", header=None, encoding="utf-8")
 
 df = bruto[0].str.split(";", expand=True)
 df.columns = df.iloc[0].str.strip()
@@ -32,5 +37,5 @@ df["produto"] = df["produto"].str.strip().str.title().fillna("Não informado")
 
 df["quantidade"] = pd.to_numeric(df["quantidade"], errors="coerce").fillna(0)
 
-df.to_csv("ex001/planilhas/vendas_loja.csv", index=False)
+df.to_csv(PASTA_PLANILHAS / "vendas_loja.csv", index=False)
 print(df)
