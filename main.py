@@ -1,9 +1,14 @@
 # Biblioteca para manipular tabelas (DataFrames)
+from pathlib import Path
+
 import pandas as pd
+
+# Pasta "planilhas" ao lado deste arquivo (funciona de qualquer pasta onde o terminal esteja)
+PASTA_PLANILHAS = Path(__file__).parent / "planilhas"
 
 # ---------- EXTRACT: leitura dos dados ----------
 # Lê o CSV de vendas e guarda no DataFrame "df"
-df = pd.read_csv("ex001/planilhas/vendas_loja.csv", encoding="utf-8")
+df = pd.read_csv(PASTA_PLANILHAS / "vendas_loja.csv", encoding="utf-8")
 
 
 # ---------- TRANSFORM: criação das colunas calculadas (uma por venda) ----------
@@ -62,7 +67,7 @@ faturamento_bruto["faturamento bruto"] = faturamento_bruto["faturamento bruto"].
 mais_vendido_loja["total venda"] = mais_vendido_loja["total venda"].map("R${:,.2f}".format)
 
 # ---------- LOAD: salvando tudo em um único arquivo Excel ----------
-with pd.ExcelWriter("ex001/planilhas/vendas_loja.xlsx") as writer:
+with pd.ExcelWriter(PASTA_PLANILHAS / "vendas_loja.xlsx") as writer:
     # Aba com todas as vendas já formatadas
     df_formatado.to_excel(writer, sheet_name="Dados completos", index=False)
     # Aba com o total vendido por loja
