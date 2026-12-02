@@ -1,0 +1,246 @@
+﻿venda_id;data_venda;loja;produto;quantidade;preco_unitario;desconto_reais;vendedor
+V5153;04/08/2026;Loja Shopping;Fone Bluetooth;1;129.9;5;VEN03
+V5032;15/09/2026;Loja Norte;Mochila;2;99.9;0;VEN05
+V5049;02/09/2026;Loja Norte;Cafeteira;1;189.9;0;VEN08
+V5062;31/08/2026;Loja Centro;Fone Bluetooth;2;129.9;0;VEN10
+V5240;06/09/2026;Loja Shopping;cafeteira;3;189.9;0;VEN10
+V5143;25/08/2026;Loja Online;Fone Bluetooth;1;129.9;10;VEN13
+V5102;03/09/2026;Loja Norte;Garrafa térmica;1;49.9;0;VEN01
+V5225;14/09/2026;LOJA ONLINE ;;4;189.9;10;VEN09
+V5239;01/08/2026;Loja Norte;Fone Bluetooth;3;129.9;10;VEN07
+V5107;15/08/2026;Loja Shopping;;3;129.9;15;VEN15
+V5184;24/10/2026;loja shopping;Teclado;3;159.9;0;VEN08
+V5012;23/10/2026;Loja Centro;;2;99.9;5;VEN05
+V5209;08/10/2026;Loja Centro;Mochila;3;99.9;10;VEN06
+V5219;23/09/2026;Loja Centro;Garrafa térmica;;49.9;5;VEN02
+V5099;04/08/2026;Loja Online;Mochila;2;99.9;0;VEN11
+V5064;24/09/2026;Loja Norte;Cafeteira;4;189.9;5;VEN12
+V5095;25/10/2026;Loja Sul;Garrafa térmica;4;49.9;0;VEN08
+V5008;17/08/2026;Loja Centro;Luminária;3;79.9;0;VEN09
+V5160;02/08/2026;Loja Online;Fone Bluetooth;1;129.9;0;VEN10
+V5121;17/08/2026;Loja Norte;Mochila;3;99.9;10;VEN07
+V5185;03/08/2026;Loja Centro;Teclado;4;159.9;15;VEN01
+V5201;30/10/2026;Loja Norte;Cafeteira;2;189.9;0;VEN08
+V5084;06/09/2026;Loja Centro;Teclado;3;159.9;10;VEN10
+V5203;12/09/2026;Loja Norte;Mochila;3;99.9;5;VEN01
+V5022;27/08/2026;Loja Centro;Mochila;4;99.9;0;VEN14
+V5231;15/09/2026;Loja  Sul;Fone Bluetooth;3;129.9;10;VEN08
+V5093;21/09/2026;Loja Norte;Mochila;4;99.9;15;VEN09
+V5167;04/10/2026;Loja Centro;Garrafa térmica;4;49.9;0;VEN10
+V5007;07/10/2026;Loja Online;Luminária;3;79.9;10;VEN13
+V5088;21/08/2026;Loja Online;Luminária;3;79.9;15;VEN05
+V5165;31/08/2026;Loja Online;Luminária;3;79.9;0;VEN13
+V5013;10/09/2026;Loja Sul;Garrafa térmica;3;49.9;0;VEN14
+V5186;21/08/2026;Loja Sul;Mochila;1;99.9;10;VEN11
+V5200;01/08/2026;Loja Centro;Luminária;4;79.9;0;VEN06
+V5079;28/09/2026;Loja Centro;Fone Bluetooth;2;129.9;5;VEN09
+V5053;24/10/2026;Loja Centro;Fone Bluetooth;4;129.9;0;VEN04
+V5024;17/10/2026;Loja Centro;Fone Bluetooth;3;129.9;0;VEN13
+V5128;24/09/2026;Loja Centro;Garrafa térmica;3;49.9;5;VEN02
+V5226;28/09/2026;Loja Centro;Teclado;1;159.9;10;VEN06
+V5208;29/09/2026;Loja Shopping;Cafeteira;3;189.9;15;VEN09
+V5123;14/10/2026;Loja Norte;Fone Bluetooth;2;129.9;0;VEN07
+V5164;31/10/2026;Loja Sul;Teclado;3;159.9;0;VEN04
+V5025;16/08/2026;Loja Shopping;Cafeteira;2;189.9;0;VEN09
+V5033;07/09/2026;Loja Norte;Teclado;1;159.9;10;VEN15
+V5235;14/08/2026;Loja Shopping;Mochila;4;99.9;0;VEN08
+V5228;28/09/2026;Loja Centro;Garrafa térmica;1;49.9;0;VEN12
+V5223;19/09/2026;Loja Sul;Luminária;2;79.9;5;VEN12
+V5210;10/08/2026;Loja Online;Luminária;1;79.9;5;VEN13
+V5011;20/10/2026;Loja Centro;Cafeteira;2;189.9;0;VEN15
+V5136;22/09/2026;Loja Centro;Fone Bluetooth;3;129.9;0;VEN11
+V5150;12/08/2026;Loja Centro;Garrafa térmica;2;49.9;0;VEN07
+V5125;11/10/2026;Loja Centro;Fone Bluetooth;4;R$ 129,90;0;VEN09
+V5030;12/08/2026;Loja Centro;Garrafa térmica;2;49.9;0;VEN12
+V5232;14/09/2026;Loja Online;Mochila;3;99.9;10;VEN13
+V5017;27/08/2026;Loja Shopping;Fone bluetooth ;4;129.9;0;VEN15
+V5222;13/09/2026;Loja Norte;Fone Bluetooth;3;129.9;0;VEN12
+V5037;10/09/2026;Loja Centro;Cafeteira;3;189.9;0;VEN03
+V5056;14/08/2026;Loja Shopping;;2;R$ 159,90;0;VEN02
+V5002;15/09/2026;Loja Norte;Cafeteira;1;R$ 189,90;0;VEN15
+V5154;15/10/2026;Loja Online;Cafeteira;4;189.9;10;VEN07
+V5144;07/08/2026;Loja Shopping;Fone Bluetooth;3;R$ 129,90;0;VEN15
+V5052;03/08/2026;Loja Online;Fone Bluetooth;2;129.9;0;VEN02
+V5042;20/09/2026;Loja Sul;Luminária;1;79.9;10;VEN14
+V5087;29/09/2026;Loja Sul;Mochila;3;99.9;5;VEN12
+V5237;14/09/2026;Loja Norte;Teclado;4;159.9;5;VEN12
+V5221;02/10/2026;Loja Centro;Cafeteira;2;189.9;0;VEN09
+V5114;29/08/2026;Loja Shopping;Cafeteira;4;189.9;0;VEN09
+V5145;05/09/2026;Loja Shopping;Fone Bluetooth;4;129.9;0;VEN05
+V5233;30/09/2026;Loja Online;Fone Bluetooth;4;129.9;15;VEN14
+V5175;31/08/2026;Loja Centro;Luminária;1;79.9;15;VEN13
+V5180;03/10/2026;Loja Sul;Teclado;4;159.9;0;VEN06
+V5213;10/08/2026;Loja Sul;Teclado;1;159.9;0;VEN10
+V5137;06/10/2026;Loja Norte;Luminária;3;79.9;0;VEN01
+V5078;28/09/2026;Loja Online;Fone Bluetooth;2;129.9;0;VEN08
+V5193;22/09/2026;Loja Norte;Teclado;1;159.9;0;VEN04
+V5006;31/10/2026;Loja Centro;Mochila;3;99.9;10;VEN05
+V5183;09/09/2026;Loja Sul;Garrafa térmica;4;49.9;0;VEN15
+V5086;15/08/2026;Loja Online;Fone Bluetooth;2;129.9;15;VEN10
+V5207;19/08/2026;Loja Online;Fone Bluetooth;4;129.9;10;VEN11
+V5169;03/10/2026;Loja Sul;Fone Bluetooth;3;129.9;0;VEN04
+V5015;16/10/2026;Loja Centro;Mochila;2;99.9;10;VEN10
+V5127;06/09/2026;Loja Shopping;Cafeteira;3;189.9;0;VEN05
+V5048;23/09/2026;Loja Sul;Mochila;4;99.9;5;VEN13
+V5063;22/09/2026;Loja Sul;Cafeteira;3;189.9;0;VEN08
+V5140;12/09/2026;loja shopping;Fone Bluetooth;4;129.9;5;VEN04
+V5234;11/08/2026;Loja Shopping;Fone Bluetooth;3;129.9;0;VEN02
+V5009;13/08/2026;LOJA ONLINE ;Garrafa térmica;3;49.9;0;VEN08
+V5138;30/09/2026;Loja Shopping;Mochila;2;99.9;0;VEN03
+V5041;31/08/2026;Loja Online;cafeteira;3;189.9;10;VEN09
+V5130;29/10/2026;Loja Centro;Garrafa térmica;3;49.9;0;VEN12
+V5104;28/10/2026;Loja Norte;Fone Bluetooth;2;129.9;0;VEN09
+V5046;29/08/2026;Loja Centro;Fone Bluetooth;2;129.9;0;VEN14
+V5146;14/10/2026;Loja Sul;Teclado;4;159.9;0;VEN13
+V5034;01/09/2026;Loja Online;Teclado;2;159.9;15;VEN15
+V5172;22/08/2026;Loja Online;Cafeteira;1;189.9;0;VEN06
+V5016;23/08/2026;Loja Centro;Cafeteira;1;189.9;0;VEN14
+V5068;06/08/2026;Loja Online;Teclado;2;159.9;0;VEN12
+V5082;17/08/2026;Loja Sul;Fone Bluetooth;2;129.9;0;VEN04
+V5216;06/09/2026;Loja Shopping;Mochila;1;R$ 99,90;15;VEN01
+V5224;29/10/2026;Loja Centro;Mochila;2;99.9;0;VEN08
+V5031;15/10/2026;Loja Norte;Cafeteira;1;189.9;0;VEN06
+V5040;17/09/2026;Loja Shopping;Garrafa térmica;3;49.9;10;VEN07
+V5043;03/08/2026;Loja Centro;Luminária;4;79.9;0;VEN11
+V5126;26/10/2026;Loja Centro;Garrafa térmica;1;49.9;0;VEN05
+V5018;23/08/2026;Loja Norte;Luminária;2;79.9;10;VEN13
+V5155;24/08/2026;Loja Online;Fone Bluetooth;4;129.9;10;VEN09
+V5051;20/10/2026;Loja Norte;Luminária;1;79.9;5;VEN06
+V5112;18/10/2026;Loja Sul;Garrafa térmica;1;49.9;10;VEN03
+V5035;07/10/2026;Loja Shopping;Cafeteira;1;189.9;10;VEN05
+V5225;14/09/2026;LOJA ONLINE ;;4;189.9;10;VEN09
+V5211;08/10/2026;Loja Centro;Cafeteira;2;189.9;0;VEN04
+V5227;12/09/2026;Loja Sul;Fone Bluetooth;1;129.9;0;VEN13
+V5091;10/09/2026;Loja Centro;Garrafa térmica;4;49.9;5;VEN14
+V5067;01/09/2026;Loja Centro;Mochila;1;99.9;5;VEN09
+V5173;20/10/2026;Loja Online;Fone Bluetooth;4;129.9;0;VEN12
+V5038;02/08/2026;Loja Norte;Luminária;1;79.9;0;VEN15
+V5039;21/08/2026;Loja Shopping;Cafeteira;4;189.9;0;VEN10
+V5096;29/09/2026;Loja Centro;TECLADO;1;159.9;10;VEN08
+V5189;28/10/2026;Loja Shopping;Garrafa térmica;1;R$ 49,90;10;VEN12
+V5132;24/09/2026;Loja Norte;Teclado;2;159.9;0;VEN01
+V5065;25/09/2026;Loja Online;Fone Bluetooth;2;129.9;5;VEN07
+V5094;24/09/2026;Loja Norte;Fone Bluetooth;4;129.9;0;VEN10
+V5109;05/08/2026;Loja Centro;Cafeteira;1;R$ 189,90;0;VEN10
+V5168;24/09/2026;Loja Centro;Garrafa térmica;2;49.9;10;VEN14
+V5089;03/10/2026;Loja Sul;Teclado;3;159.9;5;VEN07
+V5230;26/08/2026;Loja Centro;Mochila;3;99.9;10;VEN06
+V5020;07/09/2026;loja centro ;Cafeteira;3;189.9;5;VEN01
+V5215;27/10/2026;Loja Norte;Mochila;3;99.9;0;VEN12
+V5194;21/08/2026;Loja Norte;Luminária;4;79.9;0;VEN06
+V5027;22/09/2026;Loja Centro;Fone Bluetooth;3;129.9;0;VEN11
+V5148;15/09/2026;Loja Shopping;Luminária;3;79.9;0;VEN01
+V5152;23/10/2026;Loja Norte;Cafeteira;;189.9;0;VEN11
+V5133;11/09/2026;Loja Sul;Fone Bluetooth;3;129.9;0;VEN02
+V5197;29/08/2026;Loja Shopping;Mochila;1;99.9;0;VEN11
+V5220;07/08/2026;loja centro ;Luminária;3;79.9;0;VEN15
+V5195;05/10/2026;Loja Shopping;Fone Bluetooth;1;129.9;15;VEN11
+V5236;08/08/2026;Loja Shopping;Teclado;3;159.9;0;VEN05
+V5141;25/08/2026;Loja Norte;Mochila;3;99.9;10;VEN07
+V5073;10/09/2026;Loja Shopping;Teclado;2;159.9;0;VEN14
+V5238;17/08/2026;Loja Norte;Teclado;2;159.9;0;VEN14
+V5139;29/09/2026;Loja Shopping;Cafeteira;1;189.9;0;VEN09
+V5047;01/09/2026;Loja Online;Teclado;3;159.9;15;VEN10
+V5055;04/08/2026;Loja Norte;Teclado;4;159.9;10;VEN11
+V5190;08/09/2026;Loja Shopping;Luminária;4;79.9;5;VEN04
+V5072;29/08/2026;Loja Online;Luminária;2;79.9;0;VEN04
+V5151;28/10/2026;Loja Norte;Luminária;3;79.9;5;VEN04
+V5003;13/08/2026;Loja Norte;Fone Bluetooth;;129.9;5;VEN09
+V5029;18/10/2026;Loja Online;Cafeteira;3;189.9;10;VEN02
+V5010;13/09/2026;Loja Shopping;Cafeteira;4;189.9;5;VEN11
+V5070;11/09/2026;Loja Shopping;Cafeteira;;189.9;5;VEN10
+V5212;23/08/2026;Loja Norte;Garrafa térmica;1;49.9;0;VEN06
+V5098;10/10/2026;Loja Online;Fone Bluetooth;4;129.9;0;VEN05
+V5103;16/08/2026;Loja Norte;Mochila;4;99.9;5;VEN10
+V5058;21/08/2026;Loja Shopping;Cafeteira;3;189.9;10;VEN11
+V5081;18/10/2026;Loja Online;Luminária;2;79.9;10;VEN01
+V5149;23/08/2026;Loja Centro;Cafeteira;1;189.9;5;VEN06
+V5113;13/10/2026;Loja Centro;Fone Bluetooth;2;129.9;0;VEN10
+V5001;09/08/2026;Loja Sul;Mochila;3;99.9;0;VEN01
+V5178;16/09/2026;Loja Sul;Fone Bluetooth;;129.9;15;VEN15
+V5187;21/10/2026;Loja Centro;Fone Bluetooth;1;129.9;15;VEN02
+V5217;17/10/2026;Loja Centro;Garrafa térmica;4;49.9;10;VEN05
+V5092;13/08/2026;Loja Norte;Fone Bluetooth;;129.9;0;VEN09
+V5115;31/08/2026;Loja Online;Teclado;2;159.9;10;VEN03
+V5198;19/08/2026;Loja Sul;Teclado;2;159.9;0;VEN04
+V5117;16/08/2026;Loja Centro;Garrafa térmica;3;49.9;10;VEN15
+V5229;01/10/2026;Loja Shopping;Garrafa térmica;3;49.9;5;VEN09
+V5019;06/08/2026;Loja Shopping;Mochila;2;99.9;0;VEN13
+V5170;25/10/2026;Loja Online;Teclado;3;159.9;15;VEN06
+V5202;11/08/2026;Loja Online;Fone Bluetooth;1;129.9;0;VEN06
+V5044;31/08/2026;Loja Norte;Fone Bluetooth;4;129.9;0;VEN03
+V5106;07/09/2026;Loja Online;Cafeteira;2;189.9;0;VEN10
+V5158;30/10/2026;Loja Shopping;Mochila;4;99.9;10;VEN03
+V5021;03/08/2026;Loja Online;Fone Bluetooth;1;129.9;5;VEN12
+V5122;17/09/2026;Loja Norte;Mochila;2;99.9;5;VEN09
+V5100;25/08/2026;Loja Shopping;Cafeteira;1;189.9;0;VEN13
+V5085;14/08/2026;Loja Shopping;Luminária;4;79.9;10;VEN13
+V5060;30/08/2026;Loja Sul;Garrafa térmica;3;49.9;5;VEN14
+V5059;11/09/2026;Loja Sul;Garrafa térmica;3;49.9;15;VEN12
+V5157;06/10/2026;Loja Shopping;Cafeteira;2;189.9;10;VEN10
+V5004;17/09/2026;Loja Online;Garrafa térmica;2;49.9;10;VEN09
+V5206;13/10/2026;Loja Shopping;Cafeteira;;189.9;5;VEN04
+V5071;04/08/2026;Loja Sul;Fone Bluetooth;2;129.9;10;VEN05
+V5171;01/10/2026;Loja Centro;Cafeteira;3;189.9;0;VEN09
+V5061;24/09/2026;Loja Sul;Garrafa térmica;3;49.9;10;VEN06
+V5176;05/10/2026;Loja Norte;Cafeteira;1;189.9;15;VEN11
+V5108;07/09/2026;Loja Norte;Garrafa térmica;3;49.9;5;VEN02
+V5054;09/09/2026;Loja Norte;Garrafa térmica;4;49.9;0;VEN14
+V5182;29/10/2026;Loja Norte;Luminária;2;79.9;0;VEN10
+V5069;30/08/2026;Loja Centro;Luminária;4;79.9;5;VEN13
+V5116;06/09/2026;loja centro ;Teclado;2;159.9;5;VEN06
+V5166;15/10/2026;Loja Norte;Fone Bluetooth;3;129.9;0;VEN02
+V5045;31/10/2026;Loja Centro;Luminária;4;79.9;0;VEN04
+V5066;13/09/2026;Loja Sul;Cafeteira;1;189.9;0;VEN06
+V5005;14/09/2026;Loja Centro;Luminária;4;79.9;0;VEN13
+V5057;04/08/2026;Loja Centro;Teclado;2;159.9;0;VEN05
+V5026;05/10/2026;Loja Online;Luminária;4;79.9;0;VEN06
+V5080;14/09/2026;Loja Sul;Luminária;4;79.9;5;VEN11
+V5199;07/09/2026;Loja Sul;Garrafa térmica;2;49.9;10;VEN09
+V5188;28/09/2026;Loja Centro;Mochila;4;99.9;0;VEN11
+V5028;03/09/2026;Loja Norte;Teclado;2;159.9;5;VEN02
+V5111;24/09/2026;Loja Online;Fone Bluetooth;2;129.9;15;VEN08
+V5161;11/08/2026;Loja Shopping;Mochila;1;99.9;5;VEN13
+V5214;06/09/2026;Loja Centro;Fone Bluetooth;1;129.9;10;VEN06
+V5174;04/08/2026;Loja Shopping;Teclado;2;159.9;5;VEN09
+V5074;24/09/2026;Loja Online;Garrafa térmica;1;49.9;15;VEN07
+V5110;25/10/2026;Loja Norte;Fone Bluetooth;3;129.9;10;VEN03
+V5124;21/09/2026;Loja Norte;Mochila;1;99.9;5;VEN06
+V5141;25/08/2026;Loja Norte;Mochila;3;99.9;10;VEN07
+V5179;05/09/2026;Loja Shopping;Cafeteira;4;R$ 189,90;0;VEN06
+V5147;01/10/2026;Loja Online;Teclado;4;159.9;5;VEN10
+V5097;24/10/2026;Loja Online;Cafeteira;3;189.9;10;VEN09
+V5192;29/10/2026;Loja Centro;Mochila;3;99.9;0;VEN05
+V5120;12/08/2026;Loja Norte;Garrafa térmica;3;49.9;10;VEN12
+V5159;04/08/2026;Loja Shopping;Cafeteira;3;189.9;0;VEN04
+V5162;30/08/2026;Loja Online;Fone Bluetooth;1;129.9;0;VEN03
+V5164;31/10/2026;Loja Sul;Teclado;3;159.9;0;VEN04
+V5101;22/10/2026;Loja Norte;Fone Bluetooth;3;129.9;10;VEN06
+V5191;12/09/2026;Loja Norte;Luminária;2;79.9;10;VEN09
+V5036;10/08/2026;Loja Online;Mochila;1;99.9;5;VEN03
+V5090;02/10/2026;Loja Centro;Mochila;3;99.9;0;VEN03
+V5083;26/08/2026;Loja Online;Fone Bluetooth;1;129.9;0;VEN02
+V5014;02/08/2026;Loja Shopping;Fone Bluetooth;3;129.9;15;VEN05
+V5205;07/08/2026;Loja Centro;Cafeteira;4;189.9;0;VEN06
+V5105;16/10/2026;Loja Centro;Fone Bluetooth;1;129.9;0;VEN07
+V5118;14/08/2026;Loja Centro;Fone Bluetooth;2;129.9;5;VEN01
+V5129;22/10/2026;Loja Shopping;Cafeteira;1;189.9;0;VEN04
+V5075;03/08/2026;Loja Norte;Mochila;4;99.9;5;VEN06
+V5119;06/08/2026;Loja Norte;Teclado;2;159.9;0;VEN03
+V5204;16/08/2026;Loja Shopping;Cafeteira;3;189.9;0;VEN12
+V5163;07/10/2026;Loja Norte;Fone Bluetooth;2;129.9;0;VEN08
+V5218;17/08/2026;Loja Norte;Luminária;2;R$ 79,90;0;VEN15
+V5142;02/09/2026;Loja Online;Fone Bluetooth;4;129.9;0;VEN12
+V5134;25/10/2026;Loja Online;Fone Bluetooth;3;129.9;0;VEN12
+V5181;05/10/2026;Loja Sul;Cafeteira;3;189.9;15;VEN06
+V5050;25/09/2026;Loja Shopping;Cafeteira;3;189.9;5;VEN09
+V5023;25/09/2026;Loja Centro;Teclado;3;159.9;0;VEN07
+V5177;18/09/2026;Loja Centro;Cafeteira;2;189.9;0;VEN02
+V5077;13/09/2026;Loja Sul;Cafeteira;3;189.9;0;VEN13
+V5196;14/10/2026;Loja Norte;Luminária;3;79.9;10;VEN14
+V5004;17/09/2026;Loja Online;Garrafa térmica;2;49.9;10;VEN09
+V5131;11/09/2026;Loja Online;Fone Bluetooth;3;129.9;10;VEN12
+V5207;19/08/2026;Loja Online;Fone Bluetooth;4;129.9;10;VEN11
+V5135;01/10/2026;Loja Norte;;1;189.9;0;VEN12
+V5156;13/09/2026;Loja Sul;Mochila;3;99.9;0;VEN03
+V5076;18/10/2026;Loja Norte;Fone Bluetooth;1;129.9;0;VEN13
